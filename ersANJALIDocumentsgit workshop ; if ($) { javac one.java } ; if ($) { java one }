@@ -1,0 +1,25 @@
+[33mcommit fd8ef02ef24d9c1b6fa8cb9b4f9b9cea2cef4876[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Soumya Dhanishetti <soumyadhanishetti07@gmail.com>
+Date:   Fri Dec 19 16:42:31 2025 +0530
+
+    Hello.java  file added
+
+[1mdiff --git a/Hello.class b/Hello.class[m
+[1mnew file mode 100644[m
+[1mindex 0000000..2578f0e[m
+Binary files /dev/null and b/Hello.class differ
+[1mdiff --git a/Hello.java b/Hello.java[m
+[1mnew file mode 100644[m
+[1mindex 0000000..f9a77bb[m
+[1m--- /dev/null[m
+[1m+++ b/Hello.java[m
+[36m@@ -0,0 +1,5 @@[m
+[32m+[m[32mpublic class Hello{[m
+[32m+[m[32m    public static void main(String...args){[m
+[32m+[m[32m    System.out.println("hello");[m
+[32m+[m[32m    }[m
+[32m+[m[32m}[m
+\ No newline at end of file[m
+[1mdiff --git a/Hello.jv b/Hello.jv[m
+[1mnew file mode 100644[m
+[1mindex 0000000..e69de29[m
